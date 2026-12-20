@@ -1,6 +1,15 @@
 
+// let div=document.createElement("div")
 
-const mobiles = [
+
+// div.innerHTML="<h4>Hello dosto</h4>"
+
+// let select=document.querySelector(".info")
+
+// console.log(select)
+// select.append(div)
+// console.log(div)
+const mobiles= [
   {
     id: 1,
     brand: "Apple",
@@ -94,14 +103,26 @@ const mobiles = [
 ];
 
 
+let select = document.querySelector("#Products-list");
 
-let div=document.createElement("div")
+mobiles.forEach((item) => {
+  let card = document.createElement("div");
+  card.className = "card";
 
+  card.innerHTML = `
+    <div class="left">
+      <img src="https://th.bing.com/th/id/OIP.oW8pDX4RmiBgsxv3g4vLVAHaNK?r=0&pid=CanonicalCanvas" alt="${item.model}">
+    </div>
+    <div class="right">
+      <span class="brand">${item.brand}</span>
+      <h3>${item.model}</h3>
+    
+      <p><b>RAM:</b> ${item.ram}</p>
+      <p><b>Storage:</b> ${item.storage}</p>
+      <p><b>Color:</b> ${item.color}</p>
+     
+    </div>
+  `;
 
-div.innerHTML="<h4>Hello dosto</h4>"
-
-let select=document.querySelector(".info")
-
-console.log(select)
-select.append(div)
-console.log(div)
+  select.appendChild(card);
+});
