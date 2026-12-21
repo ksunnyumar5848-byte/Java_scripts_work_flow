@@ -38,9 +38,27 @@
 
 
 
+/*
+---------------------What are the dom------------------
+dom are document object model
+
+ye mere ko html kai  code ko parse karta hai or tree kai formate mai 
 
 
+*/
 
+console.log(document)
+
+let select=document.querySelector("#heading")
+
+select.innerHTML="<h1>yes sir i am the good </h1>"
+
+let create=document.createElement("p")
+create.textContent="hi sunny your are the fullstack devloper and learn the java scripts "
+
+select.append(create)
+
+console.log(select)
 
 
 
