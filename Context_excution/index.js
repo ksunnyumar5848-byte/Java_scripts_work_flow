@@ -66,3 +66,22 @@
 
 
 
+function Parent(){
+    let a=90
+
+    console.log("hi i am the parent ")
+
+    function child(){
+        console.log("hi i am the child ")
+          a=a+1
+        return a
+    }
+  
+   return child
+}
+
+
+
+
+
+
