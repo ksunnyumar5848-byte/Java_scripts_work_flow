@@ -73,7 +73,7 @@ function Parent(){
 
     function child(){
         console.log("hi i am the child ")
-          a=a+1
+        a=a+1
         return a
     }
   
@@ -81,6 +81,25 @@ function Parent(){
 }
 
 
+
+function Outer(){
+    let counter=0;
+
+    function Innner(){
+        counter=counter+1
+        console.log(counter)
+    }
+    return Innner
+}
+
+let result=Outer()
+
+result()
+result()
+result()
+result()
+result()
+result()
 
 
 
