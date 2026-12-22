@@ -48,18 +48,39 @@
 // -----          Problem number 2 call hell
 
 
-function SearchPizza(cb1){
-  console.log("Pizza is Searching ......")
+// function SearchPizza(cb1){
+//   console.log("Pizza is Searching ......")
 
+//   setTimeout(function(){
+//     console.log("Here is Pizza Menu ........? ")
+//     let price=600;
+//     cb1(price)
+//   },6000)
+// }
+
+
+// SearchPizza(function(price){
+//   console.log(price)
+// })
+
+//----------  Real life  callback and call Hell problem ---------------------------
+
+
+function Go_Home(callback){
+  console.log("Hello sunny are you go to the home ........")
   setTimeout(function(){
-    console.log("Here is Pizza Menu ........? ")
-    let price=600;
-    cb1(price)
-  },6000)
+  console.log("OK what are the next Plain ")
+   callback()
+  })
+}
+
+function To_to_Libaray(){
+   setTimeout(function(){
+    console.log("yes you can defnatily go bro ")
+  },500)
 }
 
 
-SearchPizza(function(price){
-  console.log(price)
+Go_Home(function(){
+  console.log("Here After the go to home then print")
 })
-
